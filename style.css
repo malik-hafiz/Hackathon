@@ -1,6 +1,13 @@
 :root{
     --main-color: #1572d3
 }
+:root{
+      --bg:#0f2a3b; 
+      --muted:#9fb3c1;
+      --accent:#cfeaf6;
+      --max-width:1200px;
+      --gap:24px;
+    }
 .nav{
     display: flex;
     align-items: center;
@@ -48,31 +55,30 @@
 }
 
  @media(max-width: 768px){
+     .nav a{
+      display: flex;
+      position: absolute;
+      left: 20px;
+      top: 20px;
+     }
+     .nav .list{
+      display: none;
+     }
+     .btn{
+      position: absolute;
+      top: 14px;
+      right: 0px;
+      
+     }
+     .btn .b1{
+      margin-right: 10px;
+     }
+     .btn .b2{
+      padding: 5px 15px;
+     } 
 
-  .list{
-    position: absolute;
-    top: 70px;
-    left: 0;
-    width: 100%;
-    background: #fff;
-    flex-direction: column;
-    text-align: center;
-    padding: 20px 0;
-    gap: 20px;
-    display: none;
-  }
+     
 
-  .list.active{
-    display: flex;
-  }
-
-  .hamburger{
-    display: block;
-  }
-
-  .btn{
-    display: none;
-  }
 }
  .main1{
     display: flex;
@@ -165,16 +171,36 @@
    border-radius: 10px;
    border: white;
    margin-top: 100px;
-   margin-left: 800px;
+   margin-left: 900px;
  }
  .deal h1{
    text-align: center;
    margin-top: 20px;
  }
- .card1{
+ .card0{
    display: flex;
    justify-content: space-around;
+ }
+  .card1{
+   display: block;
+   border: #9fb3c1 2px solid;
+   width: 350px;
    margin-top: 50px;
+   border-radius: 20px;
+ } 
+ .cd2{
+   margin: 30px 50px;
+ }
+ .card1 button{
+   background-color: var(--main-color);
+   color: white;
+   padding: 10px 80px;
+   border: white;
+   border-radius: 10px;
+   margin-left: 10px;
+ }
+ .card1 b {
+   margin-left: 120px;
  }
  .about button{
    background-color: #ecf5ff;
@@ -183,7 +209,7 @@
    border: white;
    padding: 10px 20px;
    margin-top: 100px;
-   margin-left: 800px;
+   margin-left: 900px;
  }
  .about h1 {
       margin-top: 30px;
@@ -198,3 +224,190 @@
    margin-left: 80px;
  }
  
+
+ 
+    .site-footer{
+      display: flex;
+      background:var(--bg);
+      color:var(--accent);
+      
+    } 
+    .footer-top{
+      display:flex;
+      justify-content:space-between;
+      padding-bottom:20px;
+    }
+   
+    .brand{
+      display:flex;
+      align-items: center;
+      gap:12px;
+      margin-bottom:18px;
+      /* position: absolute;
+      position: relative;
+      top: 80px; */
+    } 
+   
+    .brand h3{
+      margin:0;
+      font-size:1.05rem
+   }
+    .contacts{
+      margin-top:6px;
+      color:var(--muted);
+      line-height:1.8;
+      font-size:0.95rem
+   }
+    .contact-item{
+      display:flex;
+      gap:10px;
+      align-items:center
+   }
+    .icon{
+      width:18px;
+      height:18px;
+      opacity:0.95
+    }
+    .links-grid{
+      display:flex;
+      gap:36px;
+      justify-content:center;
+      margin-left: 0px;
+    }
+    
+    .link-col h4{
+      margin:0 0 12px 0;
+      font-weight:600;
+      color:var(--accent)
+   }
+    .link-col ul{
+      list-style:none;
+      padding:0;
+      margin:0
+   }
+    .link-col li{
+      margin:8px 0;
+      color:var(--muted);
+      font-size:0.95rem
+   } 
+
+    .social-icons{
+      display:flex;
+      gap:10px;
+      color: #9fb3c1;
+      
+   }
+    .social-icons a{
+      padding:8px;
+      
+   }
+
+    .footer-bottom{
+      display:flex;
+      margin-right: 0px;
+      
+      gap:12px
+   }
+    .copyright{
+      color:var(--muted);
+      font-size:0.95rem
+   }
+
+    
+    @media (max-width:900px){
+      .footer-top{
+         align-items: center;
+             
+      }
+      .social-col{
+         text-align:left;
+      }
+      .links-grid{
+          justify-content:space-between
+         }
+      .copyright{
+         width:100%;
+          text-align:center;
+         }
+      .footer-bottom{
+         flex-direction:column;
+         align-items:center
+      }
+    }
+    @media (max-width:520px){
+      .links-grid{
+         gap:18px
+      }
+      .brand{
+         gap:10px
+      }
+      .brand .logo{
+         width:40px;
+         height:40px
+      }
+      .link-col h4{
+         font-size:0.98rem
+      }
+      .contact-item{
+         font-size:0.92rem
+      }
+    }
+    .rate{
+      display: flex;
+    }
+    .main2 button{
+      background-color:#cfeaf6;
+      color: var(--main-color);
+      border: white;
+      padding: 10px 30px;
+      border-radius: 10px;
+
+    }
+    @media (max-width: 786px) {
+      .card0{
+        display: block;
+        
+      }
+      .main1{
+        display: block;
+        margin-top: 50px;
+      }
+
+    }
+    
+@media (max-width:786px) {
+  .sr{
+    display: block;
+  }
+  .img{
+    display: block;
+  }
+  .bw{
+     margin-left: 100px;
+  }
+  .audi{
+    display: block;
+    margin-left:10px ;
+    
+  }
+  .audi0{
+    margin-top: 10px;
+  }
+  .audi1{
+    margin-left: 20px;
+  }
+  .audi1 button{
+    margin-left: 10px;
+  }
+  .deal button{
+    margin-left: 90px;
+  }
+  .cars0{
+    display: block;
+    margin-left: 80px;
+    
+  }
+}   
+.car1{
+  margin-right: 500px;
+}
